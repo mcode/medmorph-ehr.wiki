@@ -1,0 +1,24 @@
+# Overview
+
+An instance of the EHR and Knowledge Artifact Repository is running on `pathways.mitre.org`.
+
+| Service                      | Base URL                            |
+| ---------------------------- | ----------------------------------- |
+| EHR                          | http://pathways.mitre.org:8180/fhir |
+| Knowldge Artifact Repository | http://pathways.mitre.org:8190/fhir |
+
+## Steps to Update
+
+The service will not automatically deploy when changes are made. To update the services:
+
+```
+[localhost] $ git push
+[localhost] $ ssh pathways.mitre.org
+[pathways.mitre.org] $ cd /opt/medmorph-fhir-server
+[pathways.mitre.org] $ git pull
+[pathways.mitre.org] $ docker-compose down
+[pathways.mitre.org] $ ./build-docker-image.bat
+[pathways.mitre.org] $ docker-compose up -d
+```
+
+Before running the last command you can optionally modify the urls and ports in the `docker-compose.yml` file.
