@@ -5,7 +5,9 @@ An instance of the EHR and Knowledge Artifact Repository is running on `pathways
 | Service                      | Base URL                            |
 | ---------------------------- | ----------------------------------- |
 | EHR                          | http://pathways.mitre.org:8180/fhir |
-| Knowldge Artifact Repository | http://pathways.mitre.org:8190/fhir |
+| Knowledge Artifact Repository | http://pathways.mitre.org:8190/fhir |
+
+Note: These servers require an access token. The admin token is `admin`.
 
 ## Steps to Update
 
