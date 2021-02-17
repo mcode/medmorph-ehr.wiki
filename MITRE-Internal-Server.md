@@ -2,11 +2,11 @@
 
 An instance of the EHR and Knowledge Artifact Repository is running on `pathways.mitre.org`.
 
-| Service                      | Base URL                            |
-| ---------------------------- | ----------------------------------- |
-| EHR                          | http://pathways.mitre.org:8180/fhir |
-| Knowledge Artifact Repository | http://pathways.mitre.org:8190/fhir |
-| Public Health Authority      | http://pathways.mitre.org:8181/fhir |
+| Service                       | HTTP URL                            | HTTPS URL                            |
+| ----------------------------- | ----------------------------------- | ------------------------------------ |
+| EHR                           | http://pathways.mitre.org:8180/fhir | https://pathways.mitre.org:8440/fhir |
+| Knowledge Artifact Repository | http://pathways.mitre.org:8190/fhir | https://pathways.mitre.org:8550/fhir |
+| Public Health Authority       | http://pathways.mitre.org:8181/fhir | https://pathways.mitre.org:8660/fhir |
 
 Note: These servers require an access token. The admin token is `admin`.
 
